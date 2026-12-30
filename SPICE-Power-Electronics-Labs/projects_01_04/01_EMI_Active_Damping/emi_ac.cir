@@ -1,0 +1,22 @@
+Active EMI filter damping - low voltage conceptual dual-path comparison
+* Small-signal AC, 1V normalized disturbance; not a hardware EMI compliance model.
+* Identical passive input filters: 10uH, 10uF, 0.15ohm source, 20ohm load.
+Vin in 0 DC 12 AC 1
+Rb in lb 150m
+Lb lb ob 10u
+Rcb ob cb 25m
+Cb cb 0 10u
+Rloadb ob 0 20
+Ra in la 150m
+La la oa 10u
+Rca oa ca 25m
+Ca ca 0 10u
+Rloada oa 0 20
+* Virtual active damping: buffered output, high-pass sensed voltage.
+* Current source Gda sinks gm*(V(oa)-V(lp)); gm = 0.8S; cutoff = 4.82kHz.
+Ebuf buf 0 oa 0 1
+Rf buf lp 3.3k
+Cf lp 0 10n
+Gda oa 0 oa lp 0.8
+.ac dec 100 10 2Meg
+.end

@@ -1,0 +1,22 @@
+Low-voltage synchronous buck - ramped open-loop stage comparison
+* Same power stage and 100kHz; ramp commanded duty from 0 to 0.42 in 1ms.
+* Conceptual logic supplies non-overlap, not a physical gate-driver design.
+Vin in 0 12
+Bramp ramp 0 V=(time*100000-floor(time*100000))
+Bduty duty 0 V=min(0.42,0.42*time/1m)
+Bgh gh 0 V=5*u(V(duty)-V(ramp)-0.006)*u(V(ramp)-0.004)
+Bgl gl 0 V=5*u(V(ramp)-V(duty)-0.010)*u(0.99-V(ramp))
+S1 in sw gh 0 Smod
+S2 sw 0 gl 0 Smod
+Dhigh sw in Dbody
+Dlow 0 sw Dbody
+.model Smod SW(Ron=20m Roff=1e9 Vt=2.5 Vh=0.1)
+.model Dbody D(Is=1e-9 N=1.2 Rs=20m Cjo=5p)
+L1 sw lr 47u
+Rl lr out 50m
+Rc out co 25m
+C1 co 0 100u
+R0 out 0 10
+Iextra out 0 PULSE(0 0.5 2.5m 1u 1u 1.25m 10m)
+.tran 100n 5m 0 100n
+.end

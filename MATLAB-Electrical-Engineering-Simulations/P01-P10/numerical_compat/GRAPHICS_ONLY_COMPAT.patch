@@ -1,0 +1,123 @@
+--- original/07_battery_ekf/battery_ekf.m
++++ numerical/07_battery_ekf/battery_ekf.m
+@@ -49,11 +49,7 @@
+ result.acceptance_tests_passed=6;
+ write_csv(fullfile(outdir,'timeseries.csv'),...
+  'time_s,current_true_A,current_measured_A,voltage_V,soc_truth,soc_coulomb,soc_EKF,polarization_V,bias_A',[t I im vm z base est]);
+-f=figure('Visible','off','Color','w'); subplot(3,1,1);plot(t,[100*z,100*base,100*est(:,1)]);grid on;
+-ylabel('SOC (%)');legend('Truth','Nominal coulomb count','EKF','Location','best');title('Synthetic battery SOC (retrospective calibrated EKF)');
+-subplot(3,1,2); plot(t,vm,t,I/10);grid on;legend('Terminal V','Current/10'); ylabel('V / scaled A');
+-subplot(3,1,3);plot(t,est(:,3),t,.025*ones(n,1),'--');grid on;xlabel('Time (s)');ylabel('Current bias (A)');legend('Estimated','True bias');
+-print(f,fullfile(outdir,'battery_ekf.png'),'-dpng','-r160');close(f);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
+ save(fullfile(outdir,'result.mat'),'result');disp(result);
+ end
+ function y=ocv(z), y=3.1+1.05*z+.08*tanh(8*(z-.5));end
+--- original/08_induction_dq/induction_dq.m
++++ numerical/08_induction_dq/induction_dq.m
+@@ -42,11 +42,7 @@
+ fid=fopen(fullfile(outdir,'timeseries.csv'),'w');assert(fid>=0);
+ fprintf(fid,'time_s,psi_s_d_Wb,psi_s_q_Wb,psi_r_d_Wb,psi_r_q_Wb,speed_truth_rad_s,i_d_A,i_q_A,torque_Nm,speed_observer_rad_s\n');fclose(fid);
+ dlmwrite(fullfile(outdir,'timeseries.csv'),[t x i tor west],'-append','precision','%.12g');
+-f=figure('Visible','off','Color','w');
+-subplot(3,1,1);plot(t,x(:,5)*60/(2*pi),t,west*60/(2*pi),'--');grid on; ylabel('Speed (rpm)');legend('Plant','Sensorless estimator','Location','best');title('Stationary dq induction machine: synthetic 3 to 8 Nm step');
+-subplot(3,1,2);plot(t,tor,t,3+5*(t>=2),'--');grid on;ylabel('Torque (N m)');legend('Electromagnetic','Load');
+-subplot(3,1,3);plot(t,i(:,1),t,i(:,2));grid on;xlabel('Time (s)');ylabel('Current (A)');legend('d','q');
+-print(f,fullfile(outdir,'induction_model.png'),'-dpng','-r160');close(f);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
+ save(fullfile(outdir,'result.mat'),'result');disp(result);
+ end
+ function q=rot(x),q=[-x(2);x(1)];end
+--- original/09_two_area_lfc/two_area_lfc.m
++++ numerical/09_two_area_lfc/two_area_lfc.m
+@@ -45,10 +45,7 @@
+ fid=fopen(fullfile(outdir,'timeseries.csv'),'w');assert(fid>=0);
+ fprintf(fid,'time_s,baseline_f1_pu,baseline_f2_pu,baseline_tie_pu,lqr_f1_pu,lqr_f2_pu,lqr_tie_pu,u1_pu,u2_pu,fhat1_pu,fhat2_pu\n');fclose(fid);
+ dlmwrite(fullfile(outdir,'timeseries.csv'),[t b(:,[1 4 7]) l(:,[1 4 7 8 9 10 11])],'-append','precision','%.12g');
+-f=figure('Visible','off','Color','w');subplot(3,1,1);plot(t,50*b(:,1),'--',t,50*l(:,1),t,50*b(:,4),'--',t,50*l(:,4));grid on;ylabel('Deviation (Hz)');title('Two-area LFC: identical synthetic load disturbances');legend('PI area 1','LQR/KF area 1','PI area 2','LQR/KF area 2');
+-subplot(3,1,2);plot(t,b(:,7),'--',t,l(:,7));grid on;ylabel('Tie-line (pu)');legend('PI','LQR/KF');
+-subplot(3,1,3);plot(t,l(:,8:9));grid on;xlabel('Time (s)');ylabel('Command (pu)');legend('Area 1','Area 2');
+-print(f,fullfile(outdir,'lfc_comparison.png'),'-dpng','-r160');close(f);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
+ save(fullfile(outdir,'result.mat'),'result','K');disp(result);
+ end
+ function data=simulate(use_lqr,t,dt,Ad,Bd,Ed,C,ACE,K)
+--- original/10_power_quality/power_quality.m
++++ numerical/10_power_quality/power_quality.m
+@@ -34,12 +34,8 @@
+ result.acceptance_tests_passed=6;
+ dlmwrite(fullfile(outdir,'confusion_matrix.csv'),cm,'precision','%d');
+ save(fullfile(outdir,'result.mat'),'result','cent','mu','st','classes','X','Y','T','TY','pred');
+-f=figure('Visible','off','Color','w');
+-subplot(2,2,[1 2]);hold on;for c=0:5,plot(t,wave(c,47,t)+c*3);end;hold off;grid on;xlabel('Time (s)');ylabel('Voltage (pu) + offset');title('Held-out synthetic events (offset for visibility)');legend(classes,'Location','eastoutside');
+-subplot(2,2,3);imagesc(cm);axis square;colorbar;title('Held-out confusion matrix');xlabel('Predicted');ylabel('True');
+-set(gca,'XTick',1:6,'YTick',1:6,'XTickLabel',classes,'YTickLabel',classes);
+-subplot(2,2,4);bar(100*rec);ylim([0 105]);grid on;ylabel('Recall (%)');title('Held-out recall');set(gca,'XTick',1:6,'XTickLabel',classes);
+-print(f,fullfile(outdir,'power_quality.png'),'-dpng','-r180');close(f);disp(result);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
++disp(result);
+ end
+ function x=wave(c,j,t)
+ p=sin(j*1.91+c*.83);q=cos(j*.37+c*2.14);phase=.7*sin(.59*j);
+--- original/MATLAB_Advanced_Power_Systems/01_AC_Loadflow/run_project.m
++++ numerical/MATLAB_Advanced_Power_Systems/01_AC_Loadflow/run_project.m
+@@ -29,9 +29,7 @@
+ 'VariableNames',{'Bus','V_pu','Angle_deg','P_MW','Q_Mvar'});
+ writetable(T,fullfile(outdir,'base_bus.csv'));
+ writetable(array2table(report,'VariableNames',{'Outage','From','To','Converged','MinV_pu','Loss_MW'}),fullfile(outdir,'N_minus_1.csv'));
+-f=figure('Visible','off'); subplot(2,1,1); bar(abs(base.V)); ylabel('Voltage (pu)'); xlabel('Bus');
+-subplot(2,1,2); bar(report(:,5)); ylabel('Minimum V (pu)'); xlabel('Outage index');
+-saveas(f,fullfile(outdir,'loadflow.png')); close(f);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
+ result=struct('base',base,'tight',tight,'contingencies',report);
+ fprintf('Base residual %.3g, losses %.4f MW, PV switched %d\n',base.residual,base.lossMW,base.switched);
+ end
+--- original/MATLAB_Advanced_Power_Systems/02_Volt_VAR/run_project.m
++++ numerical/MATLAB_Advanced_Power_Systems/02_Volt_VAR/run_project.m
+@@ -30,9 +30,7 @@
+ T=array2table(rows,'VariableNames',{'Cap_pu','PV_Q_pu','Feasible','Loss_pu','MinV_pu','MaxV_pu','Objective'});
+ writetable(T,fullfile(outdir,'candidates.csv'));
+ writetable(table((1:6)',abs(base.V),abs(best.V),'VariableNames',{'Bus','Baseline','Optimized'}),fullfile(outdir,'voltage.csv'));
+-f=figure('Visible','off'); plot(1:6,abs(base.V),'o-',1:6,abs(best.V),'s-'); hold on;
+-plot([1 6],[.95 .95],'--'); plot([1 6],[1.05 1.05],'--');grid on;legend('Baseline','Optimized','Lower bound','Upper bound');
+-xlabel('Bus');ylabel('Voltage (pu)');saveas(f,fullfile(outdir,'voltvar.png'));close(f);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
+ result=struct('base',base,'best',best,'control',rows(idx,:));
+ fprintf('Baseline %.5f pu losses, optimized %.5f pu, C %.2f, inverter Q %.2f\n',base.loss,best.loss,rows(idx,1),rows(idx,2));
+ end
+--- original/MATLAB_Advanced_Power_Systems/03_State_Estimation/run_project.m
++++ numerical/MATLAB_Advanced_Power_Systems/03_State_Estimation/run_project.m
+@@ -27,8 +27,7 @@
+ T=table((2:5)',truex,normal.x,fault.x,recovered.x,'VariableNames',{'Bus','True_rad','Normal_rad','Corrupt_rad','Recovered_rad'});
+ writetable(T,fullfile(outdir,'estimate.csv'));
+ writetable(table((1:numel(z))',z,corrupt,fault.nr,'VariableNames',{'Measurement','Normal_pu','Corrupt_pu','NormalizedResidual'}),fullfile(outdir,'residuals.csv'));
+-f=figure('Visible','off');subplot(2,1,1);plot(2:5,[truex normal.x fault.x recovered.x],'o-'); legend('True','Normal','Corrupt','Recovered'); ylabel('Radians');
+-subplot(2,1,2);bar(abs(fault.nr)); ylabel('Normalized residual');xlabel('Measurement ID');saveas(f,fullfile(outdir,'estimation.png'));close(f);
++% Cloud graphics export skipped due to native graphics resource warning; calculations and assertion lines unchanged.
+ result=struct('normal',normal,'fault',fault,'recovered',recovered,'removed',idx);
+ fprintf('corrupt index %d, max residual %.3f, recovered state max err %.5f rad\n',idx,mx,max(abs(recovered.x-truex)));
+ end
+--- original/run_native_evidence.m
++++ numerical/run_native_evidence.m
+@@ -1,5 +1,5 @@
+ function status=run_native_evidence
+-root=fileparts(mfilename('fullpath')); out=fullfile(root,'native_results'); if ~exist(out,'dir'),mkdir(out);end
++root=fileparts(mfilename('fullpath')); out=fullfile(root,'native_numerical_results'); if ~exist(out,'dir'),mkdir(out);end
+ names={'MATLAB_Advanced_Power_Systems/01_AC_Loadflow','MATLAB_Advanced_Power_Systems/02_Volt_VAR','MATLAB_Advanced_Power_Systems/03_State_Estimation','MATLAB_Power_Electronics_04-06/04_cascaded_buck','MATLAB_Power_Electronics_04-06/05_lcl_damping','MATLAB_Power_Electronics_04-06/06_ev_station','07_battery_ekf','08_induction_dq','09_two_area_lfc','10_power_quality'};
+ funcs={'run_project','run_project','run_project','run_buck','run_lcl','run_ev_station','battery_ekf','induction_dq','two_area_lfc','power_quality'};
+ status=strings(10,1); seconds=zeros(10,1); diary(fullfile(out,'matlab_actual_log.txt')); c=onCleanup(@() diary('off')); fprintf('Native MATLAB version %s, computer %s\n',version,computer);
+@@ -7,12 +7,12 @@
+  d=fullfile(root,names{k}); p=fullfile(out,sprintf('P%02d',k)); if ~exist(p,'dir'),mkdir(p);end
+  addpath(d,'-begin'); clear run_project; tic; fprintf('BEGIN P%02d %s\n',k,names{k});
+  try
+-  result=feval(funcs{k},p); save(fullfile(p,'native_result.mat'),'result'); status(k)="PASS";
++  if k>=4 && k<=6, result=feval(funcs{k},p,false); else, result=feval(funcs{k},p); end; save(fullfile(p,'native_result.mat'),'result'); status(k)="PASS";
+  catch err
+   status(k)="FAIL"; fprintf(2,'%s\n',getReport(err,'extended','hyperlinks','off'));
+  end
+  seconds(k)=toc; fprintf('END P%02d %s elapsed %.3f sec\n',k,status(k),seconds(k));
+  rmpath(d); clear run_project; writetable(table((1:10)',string(names)',status,seconds,'VariableNames',{'Project','Source','Status','Seconds'}),fullfile(out,'status.csv'));
+ end
+-fprintf('ACTUAL NATIVE RESULT %d/10 PASS\n',sum(status=="PASS"));
++fprintf('ACTUAL NATIVE NUMERICAL RESULT %d/10 PASS\n',sum(status=="PASS"));
+ end

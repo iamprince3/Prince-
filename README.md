@@ -1,1 +1,14 @@
 # Prince-
+
+# Electrical engineering simulation portfolio
+
+Independent educational numerical studies, original model source and recorded verification evidence. All projects here are software-only models; no physical hardware commissioning or safety certification is claimed. The original code and documentation are released under the [MIT license](LICENSE).
+
+| Collection | Project count | Verified evidence scope |
+| --- | ---: | --- |
+| [MATLAB electrical engineering simulations](MATLAB-Electrical-Engineering-Simulations/RELEASE_OVERVIEW.md) · [source folder](MATLAB-Electrical-Engineering-Simulations/) | 30 | Prior MATLAB Online native numerical runs 30/30; M21–M30 5,317 native numerical rows. No claim of native graphical export, Simulink, raw GUI video or hardware. |
+| [SPICE power electronics labs](SPICE-Power-Electronics-Labs/RELEASE_OVERVIEW.md) · [source folder](SPICE-Power-Electronics-Labs/) | 15 | Recorded ngspice analyses, 58 earlier + 36 additional scoped checks. Native LTspice GUI, physical prototypes and real measurements not verified. |
+
+Both folders preserve the exact source and test evidence selected for public release, including their earlier README and checksum manifests as historical records for those earlier batches. Each release overview describes the current combined scope. The [release integrity manifest](RELEASE_SHA256SUMS.txt) covers all 166 exact public-approved source and evidence files. The original `# Prince-` heading and prior commit history are retained.
+
+No proprietary simulator binaries, private account data, field telemetry, private reports or unverified demonstration claims are provided.

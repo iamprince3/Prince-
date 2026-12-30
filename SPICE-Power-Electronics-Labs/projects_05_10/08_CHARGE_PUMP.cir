@@ -1,0 +1,18 @@
+5V switched capacitor doubler two-phase
+Vin in 0 5
+Rin in a .2
+S1 a cp g1 0 SWP
+S2 cn 0 g1 0 SWP
+S3 cn a g2 0 SWP
+S4 cp out g2 0 SWP
+Cfly cp cn 10u
+Cout out 0 47u
+Rload out 0 1k
+Rleak1 cp 0 100Meg
+Rleak2 cn 0 100Meg
+Vg1 g1 0 PULSE(0 5 0 10n 10n 9u 20u)
+Vg2 g2 0 PULSE(0 5 10u 10n 10n 9u 20u)
+.model SWP SW(Ron=0.04 Roff=100Meg Vt=2.5 Vh=0.05)
+.model DFAST D(Is=1u N=1 Rs=.03 Cjo=20p Tt=5n)
+.tran 100n 12m 0 100n uic
+.end

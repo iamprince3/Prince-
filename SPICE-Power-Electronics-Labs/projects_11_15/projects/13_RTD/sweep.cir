@@ -1,0 +1,10 @@
+PT100 ratiometric bridge
+Vexc exc 0 1
+Vtemp temp 0 0
+R1 exc p 100
+R2 exc ref 100
+R3 ref 0 100
+Bpt p 0 I=V(p)/(100+0.385*V(temp))
+Eamp out 0 p ref 20
+.dc Vtemp 0 100 1
+.end

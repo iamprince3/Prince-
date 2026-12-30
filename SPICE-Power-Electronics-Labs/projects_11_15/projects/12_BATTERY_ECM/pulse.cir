@@ -1,0 +1,8 @@
+Battery ECM
+Voc oc 0 3.7
+Rohm oc x 0.05
+Rpol x out 0.02
+Cpol x out 500
+Iload out 0 PULSE(0 1 2 1m 1m 30 100)
+.tran 0.02 65
+.end

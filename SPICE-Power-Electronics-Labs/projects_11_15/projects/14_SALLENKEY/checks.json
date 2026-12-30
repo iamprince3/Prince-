@@ -1,0 +1,58 @@
+[
+  {
+    "check": "Gain at 10 Hz",
+    "actual": -3.964008273526262e-08,
+    "expected": -3.9640078877952735e-08,
+    "abs_tolerance": 0.015,
+    "unit": "dB",
+    "PASS": true
+  },
+  {
+    "check": "Gain at 100 Hz",
+    "actual": -0.0003963827053185348,
+    "expected": -0.0003963827053194992,
+    "abs_tolerance": 0.015,
+    "unit": "dB",
+    "PASS": true
+  },
+  {
+    "check": "Gain at 1000 Hz",
+    "actual": -2.816574298407861,
+    "expected": -2.816574298407861,
+    "abs_tolerance": 0.015,
+    "unit": "dB",
+    "PASS": true
+  },
+  {
+    "check": "Gain at 10000 Hz",
+    "actual": -39.603977838462676,
+    "expected": -39.603977838462676,
+    "abs_tolerance": 0.015,
+    "unit": "dB",
+    "PASS": true
+  },
+  {
+    "check": "Gain at 100000 Hz",
+    "actual": -79.60350210151428,
+    "expected": -79.60350210151428,
+    "abs_tolerance": 0.015,
+    "unit": "dB",
+    "PASS": true
+  },
+  {
+    "check": "Gain at 1000000 Hz",
+    "actual": -119.60350205393772,
+    "expected": -119.60350205393772,
+    "abs_tolerance": 0.015,
+    "unit": "dB",
+    "PASS": true
+  },
+  {
+    "check": "Cutoff frequency",
+    "actual": 1023.0843034732733,
+    "expected": 1023.0867229058023,
+    "abs_tolerance": 1.0,
+    "unit": "Hz",
+    "PASS": true
+  }
+]

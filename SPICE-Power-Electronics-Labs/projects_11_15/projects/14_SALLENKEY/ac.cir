@@ -1,0 +1,9 @@
+Sallen-Key anti-alias filter
+Vin in 0 DC 0 AC 1
+R1 in x 10k
+R2 x y 10k
+C1 x out 22n
+C2 y 0 11n
+Ebuffer out 0 y 0 1
+.ac dec 100 10 1Meg
+.end

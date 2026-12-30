@@ -1,0 +1,41 @@
+project,check,observed,criterion,pass_
+01_EMI_Active_Damping,Passive complex transfer vs independent impedance formula,1.1053116367325727e-13,absolute error < 1e-5,True
+01_EMI_Active_Damping,Active complex transfer vs independent impedance formula,1.18483477650818e-14,absolute error < 1e-5,True
+01_EMI_Active_Damping,Baseline resonance vs ideal LC natural frequency,0.002755264029623804,relative error < 0.10,True
+01_EMI_Active_Damping,Damped maximum gain,2.1579008759372256,<= 3 dB,True
+01_EMI_Active_Damping,Resonance gain improvement,10.805983856631983,>= 6 dB,True
+01_EMI_Active_Damping,Low-frequency gain change,0.0002451254216368753,< 0.001 V/V,True
+01_EMI_Active_Damping,1MHz gain,-66.70864322119424,< -40 dB,True
+01_EMI_Active_Damping,Load-step initial sag reduction,35.12422849199549,>= 25%,True
+01_EMI_Active_Damping,Load-step window peak-to-peak reduction,55.18198045474543,>= 30%,True
+02_Isolated_Current_Sense,Raw transfer vs independent clipped affine model,4.4853010194856324e-14,max error < 1e-5 V,True
+02_Isolated_Current_Sense,Plateau 1: 0.5 A at 12 V,0.18594140587158137,< 5 mV,True
+02_Isolated_Current_Sense,Plateau 2: 2 A at 12 V,0.28200180586157586,< 5 mV,True
+02_Isolated_Current_Sense,Plateau 3: 3.5 A at 12 V,0.34649020900934246,< 5 mV,True
+02_Isolated_Current_Sense,Plateau 4: 3.5 A at 18 V,0.3067338457030111,< 5 mV,True
+02_Isolated_Current_Sense,Plateau 5: 5 A at 18 V,0.32809037351677617,< 5 mV,True
+02_Isolated_Current_Sense,Finite common-mode gain vs intended 80dB CMRR,79.92835475732898,78–82 dB,True
+02_Isolated_Current_Sense,Two-pole step 90% settling vs analytic,0.0027456551283507515,relative error < 0.05,True
+02_Isolated_Current_Sense,Overload ADC saturation error,0.32809037351677617,< 5 mV,True
+03_Synchronous_Buck,Abrupt gate overlap sample count,0.0,zero,True
+03_Synchronous_Buck,Abrupt steady output vs 5V target,4.875602669051852,4.6–5.2 V,True
+03_Synchronous_Buck,Abrupt inductor ripple vs independent slope formula,0.03434150167222038,relative error < 0.15,True
+03_Synchronous_Buck,Abrupt gate transition frequency,99999.99999999974,95–105 kHz,True
+03_Synchronous_Buck,Abrupt FFT dominant non-DC switching line,100000.0,95–105 kHz,True
+03_Synchronous_Buck,Abrupt steady input-to-load power ratio,99.66616612967535,75–100% (generic model),True
+03_Synchronous_Buck,Abrupt load step min output,4.532277982122972,> 4.3 V,True
+03_Synchronous_Buck,Ramped gate overlap sample count,0.0,zero,True
+03_Synchronous_Buck,Ramped steady output vs 5V target,4.868786024702584,4.6–5.2 V,True
+03_Synchronous_Buck,Ramped inductor ripple vs independent slope formula,0.007907319919634784,relative error < 0.15,True
+03_Synchronous_Buck,Ramped gate transition frequency,100000.0000001602,95–105 kHz,True
+03_Synchronous_Buck,Ramped FFT dominant non-DC switching line,100000.0,95–105 kHz,True
+03_Synchronous_Buck,Ramped steady input-to-load power ratio,98.45452958579746,75–100% (generic model),True
+03_Synchronous_Buck,Ramped load step min output,4.534727430283593,> 4.3 V,True
+03_Synchronous_Buck,Soft-start peak reduction vs abrupt startup,3.242889608792005, >= 2.0 V,True
+03_Synchronous_Buck,Soft-start maximum voltage,5.158236014833335,<=5.5 V,True
+04_Three_Phase_SPWM,Unfiltered line fundamental vs SPWM theoretical formula,0.0003337773342731601,relative error < 0.03,True
+04_Three_Phase_SPWM,Filtered line fundamental vs theoretical formula,0.0036185297310515957,relative error < 0.05,True
+04_Three_Phase_SPWM,Filtered all non-fundamental RMS ratio,2.3150725088917077,< 5%,True
+04_Three_Phase_SPWM,Reduction in all non-fundamental RMS ratio,97.43030014241404, >= 80%,True
+04_Three_Phase_SPWM,Three phase fundamental RMS imbalance,0.06897905379339161,< 2%,True
+04_Three_Phase_SPWM,Simulated resistive load power vs ideal fundamental estimate,0.006599947988254517,relative error < 0.10,True

@@ -1,0 +1,19 @@
+SEPIC 8V virtual open-loop step-up and load transient
+Vin in 0 8
+Rin in a .03
+L1 a sw 100u
+S1 sw 0 gate 0 SWP
+Ctransfer sw mid 33u
+L2 0 n2 100u
+R2 n2 mid .05
+D1 mid out DFAST
+Cout out 0 220u
+Rload out 0 24
+Sload out r2 step 0 SWP
+Rextra r2 0 48
+Vstep step 0 PULSE(0 5 12m 100n 100n 20m 40m)
+Vgate gate 0 PULSE(0 5 0 20n 20n 12u 20u)
+.model SWP SW(Ron=0.04 Roff=100Meg Vt=2.5 Vh=0.05)
+.model DFAST D(Is=1u N=1 Rs=.03 Cjo=20p Tt=5n)
+.tran 100n 25m 0 100n
+.end

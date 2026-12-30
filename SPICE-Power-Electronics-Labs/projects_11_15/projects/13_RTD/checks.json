@@ -1,0 +1,58 @@
+[
+  {
+    "check": "Bridge output at 0 C",
+    "actual": 0.0,
+    "expected": 0.0,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Bridge output at 20 C",
+    "actual": 0.3707602768255214,
+    "expected": 0.3707270101107385,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Bridge output at 40 C",
+    "actual": 0.7149787481612364,
+    "expected": 0.7149489322191283,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Bridge output at 60 C",
+    "actual": 1.035436956754587,
+    "expected": 1.0354101299865537,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Bridge output at 80 C",
+    "actual": 1.334512959274987,
+    "expected": 1.3344887348353551,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Bridge output at 100 C",
+    "actual": 1.614277713492321,
+    "expected": 1.6142557651991618,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Full sweep worst error",
+    "actual": 3.677242051125518e-05,
+    "expected": 0.0,
+    "abs_tolerance": 0.0001,
+    "unit": "V",
+    "PASS": true
+  }
+]

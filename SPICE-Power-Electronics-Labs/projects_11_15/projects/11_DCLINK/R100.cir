@@ -1,0 +1,7 @@
+DC link baseline
+Vbus bus 0 PULSE(0 24 1m 1u 1u 5 10)
+Rpre bus out 100
+Cdc out 0 1m
+Rbleed out 0 10k
+.tran 0.2m 0.7
+.end

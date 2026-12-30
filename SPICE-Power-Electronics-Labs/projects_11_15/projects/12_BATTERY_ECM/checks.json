@@ -1,0 +1,58 @@
+[
+  {
+    "check": "Voltage at 1s",
+    "actual": 3.7,
+    "expected": 3.7,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Voltage at 2.01s",
+    "actual": 3.649981000028601,
+    "expected": 3.649981010008563,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Voltage at 12s",
+    "actual": 3.637357953791,
+    "expected": 3.6373579599136265,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Voltage at 31.9s",
+    "actual": 3.631005797956688,
+    "expected": 3.6310057994608043,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Voltage at 32.01s",
+    "actual": 3.681011796522019,
+    "expected": 3.6810128368987125,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Voltage at 42s",
+    "actual": 3.693007642524369,
+    "expected": 3.6930080233143303,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Voltage at 64s",
+    "actual": 3.6992252252754625,
+    "expected": 3.699225266900032,
+    "abs_tolerance": 0.0015,
+    "unit": "V",
+    "PASS": true
+  }
+]

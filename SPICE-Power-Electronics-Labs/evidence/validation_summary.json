@@ -1,0 +1,142 @@
+{
+  "engine": "ngspice 44.2 shared library",
+  "native_LTspice": "NOT RUN",
+  "summary": {
+    "01_EMI_Active_Damping": {
+      "passed": 9,
+      "total": 9
+    },
+    "02_Isolated_Current_Sense": {
+      "passed": 9,
+      "total": 9
+    },
+    "03_Synchronous_Buck": {
+      "passed": 16,
+      "total": 16
+    },
+    "04_Three_Phase_SPWM": {
+      "passed": 6,
+      "total": 6
+    }
+  },
+  "metrics": {
+    "01_EMI_Active_Damping": {
+      "ac_rows": 531,
+      "step_rows": 9023,
+      "passive_peak_db": 12.963884732569209,
+      "damped_peak_db": 2.1579008759372256,
+      "peak_reduction_db": 10.805983856631983,
+      "passive_peak_hz": 15871.64292020574,
+      "ideal_lc_hz": 15915.494309189533,
+      "active_1mhz_db": -66.70864322119424,
+      "passive_sag_v": 0.24373106456850913,
+      "active_sag_v": 0.1581224085434929,
+      "ring_reduction_pct": 55.18198045474543,
+      "analytic_max_complex_error": 1.1053116367325727e-13,
+      "initial_15k_peak_db": 6.388353249053563
+    },
+    "02_Isolated_Current_Sense": {
+      "rows": 2048,
+      "shunt_ohm": 0.05,
+      "cmrr_db": 79.92835475732898,
+      "common_mode_gain_v_per_v": 0.0008066260605511152,
+      "common_mode_shift_mV": 4.839756363306691,
+      "settling_90_us": 390.0399999999852,
+      "analytic_settling_90_us": 388.97201698676054,
+      "plateaus": [
+        {
+          "current_A": 0.5,
+          "bus_V": 12,
+          "actual_adc_V": 1.8594140585941283,
+          "analytical_V": 1.8596,
+          "error_mV": -0.18594140587158137
+        },
+        {
+          "current_A": 2,
+          "bus_V": 12,
+          "actual_adc_V": 2.4593179981941384,
+          "analytical_V": 2.4596,
+          "error_mV": -0.28200180586157586
+        },
+        {
+          "current_A": 3.5,
+          "bus_V": 12,
+          "actual_adc_V": 3.0592535097909903,
+          "analytical_V": 3.0595999999999997,
+          "error_mV": -0.34649020900934246
+        },
+        {
+          "current_A": 3.5,
+          "bus_V": 18,
+          "actual_adc_V": 3.064093266154297,
+          "analytical_V": 3.0644,
+          "error_mV": -0.3067338457030111
+        },
+        {
+          "current_A": 5,
+          "bus_V": 18,
+          "actual_adc_V": 3.1996719096264834,
+          "analytical_V": 3.2,
+          "error_mV": -0.32809037351677617
+        }
+      ],
+      "max_raw_error_v": 4.4853010194856324e-14
+    },
+    "03_Synchronous_Buck": {
+      "abrupt": {
+        "rows": 101632,
+        "startup_peak_V": 8.40112562362534,
+        "steady_output_V": 4.875602669051852,
+        "duty_measured": 0.4111748141267662,
+        "load_step_min_V": 4.532277982122972,
+        "loaded_steady_V": 4.833998508179061,
+        "inductor_ripple_A": 0.644674852649521,
+        "analytical_ripple_A": 0.6232707975144329,
+        "output_ripple_Vpp": 0.03561719114178086,
+        "overlap_samples": 0,
+        "switch_hz": 99999.99999999974,
+        "fft_dominant_hz": 100000.0,
+        "input_power_W": 2.385149259653476,
+        "load_power_W": 2.3771868235669547,
+        "efficiency_pct": 99.66616612967535
+      },
+      "soft_start": {
+        "rows": 50147,
+        "startup_peak_V": 5.158236014833335,
+        "steady_output_V": 4.868786024702584,
+        "duty_measured": 0.4099998973983782,
+        "load_step_min_V": 4.534727430283593,
+        "loaded_steady_V": 4.82433563057804,
+        "inductor_ripple_A": 0.6171654467985115,
+        "analytical_ripple_A": 0.6220844677016643,
+        "output_ripple_Vpp": 0.0324235060289082,
+        "overlap_samples": 0,
+        "switch_hz": 100000.0000001602,
+        "fft_dominant_hz": 100000.0,
+        "input_power_W": 2.4077405158197096,
+        "load_power_W": 2.3705295984969483,
+        "efficiency_pct": 98.45452958579746
+      },
+      "startup_overshoot_reduction_pct": 38.60065607961472
+    },
+    "04_Three_Phase_SPWM": {
+      "rows": 60093,
+      "uniform_fft_samples": 30000,
+      "expected_line_to_line_fund_rms": 11.757550765359255,
+      "unfiltered_fund_rms": 11.753626361407212,
+      "filtered_fund_rms": 11.715005718350454,
+      "unfiltered_all_nonfund_pct": 90.09116383991037,
+      "filtered_all_nonfund_pct": 2.3150725088917077,
+      "unfiltered_2_to_40_harmonics_pct": 0.5686940487967009,
+      "filtered_2_to_40_harmonics_pct": 0.6066689008183453,
+      "phase_fundamental_rms": [
+        6.766143500315295,
+        6.761477784632714,
+        6.7642590439270105
+      ],
+      "phase_imbalance_pct": 0.06897905379339161,
+      "load_power_W": 13.732762319010373,
+      "ideal_load_power_W": 13.824000000000003
+    }
+  }
+}

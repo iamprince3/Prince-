@@ -1,0 +1,21 @@
+Active EMI filter damping - load disturbance transient
+* 12V source, identical 20ohm loads, additional 0.25A pulse.
+Vin in 0 12
+Rb in lb 150m
+Lb lb ob 10u
+Rcb ob cb 25m
+Cb cb 0 10u
+Rloadb ob 0 20
+Ilb ob 0 PULSE(0 0.25 500u 100n 100n 600u 2m)
+Ra in la 150m
+La la oa 10u
+Rca oa ca 25m
+Ca ca 0 10u
+Rloada oa 0 20
+Ila oa 0 PULSE(0 0.25 500u 100n 100n 600u 2m)
+Ebuf buf 0 oa 0 1
+Rf buf lp 3.3k
+Cf lp 0 10n
+Gda oa 0 oa lp 0.8
+.tran 200n 1.8m 0 200n
+.end

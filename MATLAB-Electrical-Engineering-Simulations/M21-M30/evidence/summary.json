@@ -1,0 +1,262 @@
+[
+  {
+    "id": "M21",
+    "title": "Negative-sequence voltage unbalance",
+    "formula": "Vseq = T Vabc / 3; VUF = 100 |V2| / |V1|",
+    "limitation": "Synthetic phasors, no feeder equipment rating or protection setting.",
+    "checks": {
+      "balanced_limit": true,
+      "closed_form": true,
+      "inverse_transform": true
+    },
+    "notes": "1 pu positive sequence nominal; A,C unchanged; B magnitude is decreased by 0\u201330%.",
+    "columns": [
+      "phase_B_reduction_pu",
+      "VUF_pct",
+      "zero_sequence_pu"
+    ],
+    "rows": 61,
+    "minimum": [
+      3.003225823983121e-14,
+      1.1702778228589004e-16
+    ],
+    "maximum": [
+      11.1111111111111,
+      0.10000000000000007
+    ]
+  },
+  {
+    "id": "M22",
+    "title": "Shunt compensation and feeder current",
+    "formula": "S = V^2 conj(1/(R+jwL)+jwC)",
+    "limitation": "Single-phase sinusoidal steady state; no live installation recommendation.",
+    "checks": {
+      "real_power_invariance": true,
+      "Q_linear": true,
+      "power_factor_peak": true
+    },
+    "notes": "50 Hz, 230 V RMS, R=30 ohm, L=0.12 H. Sweep C across ideal compensation point.",
+    "columns": [
+      "C_F",
+      "source_current_A",
+      "reactive_power_var"
+    ],
+    "rows": 401,
+    "minimum": [
+      3.090388753354792,
+      194.3908241593881
+    ],
+    "maximum": [
+      4.773856940962832,
+      859.1518296589884
+    ]
+  },
+  {
+    "id": "M23",
+    "title": "Synchronous generator electromechanical swing",
+    "formula": "M delta_ddot = Pm - K sin(delta) - D delta_dot",
+    "limitation": "Single-machine infinite-bus reduced-order model; no fault-clearing or stability certificate.",
+    "checks": {
+      "initial_equilibrium": true,
+      "settling": true,
+      "bounded": true
+    },
+    "notes": "Synthetic inertia and damping; 0.12 pu power disturbance during seconds 1\u20132.",
+    "columns": [
+      "time_s",
+      "rotor_angle_rad",
+      "speed_deviation_rad_s"
+    ],
+    "rows": 1201,
+    "minimum": [
+      0.3361805088326497,
+      -0.19253735631639915
+    ],
+    "maximum": [
+      0.4662320902706884,
+      0.14389072429829208
+    ]
+  },
+  {
+    "id": "M24",
+    "title": "PEM fuel-cell polarization and power envelope",
+    "formula": "V=V0-b log(1+i/i0)-Ri+c log(1-i/ilim)",
+    "limitation": "Empirical model, no hydrogen-system design or hardware validation.",
+    "checks": {
+      "positive": true,
+      "voltage_monotonic": true,
+      "power_bound": true
+    },
+    "notes": "Synthetic reversible potential and polarization coefficients; current-density domain restricted below limiting current.",
+    "columns": [
+      "current_density_A_cm2",
+      "cell_voltage_V",
+      "power_density_W_cm2"
+    ],
+    "rows": 169,
+    "minimum": [
+      0.6168265583147354,
+      0.010192023083802602
+    ],
+    "maximum": [
+      1.0192023083802602,
+      0.524302574567525
+    ]
+  },
+  {
+    "id": "M25",
+    "title": "Regenerative demand buffer energy cycle",
+    "formula": "E[k+1]=E[k]+P[k]dt; V=sqrt(2E/C)",
+    "limitation": "Ideal capacitor; ignores ESR, balancing, converters, and device protections.",
+    "checks": {
+      "exact_energy_balance": true,
+      "cap_relation": true,
+      "positive_energy": true
+    },
+    "notes": "48 V initial, 80 F; positive/negative power denotes absorb/discharge. No hardware design.",
+    "columns": [
+      "time_s",
+      "capacitor_voltage_V",
+      "stored_energy_Wh"
+    ],
+    "rows": 601,
+    "minimum": [
+      48.0,
+      25.6
+    ],
+    "maximum": [
+      53.53970489272424,
+      31.85
+    ]
+  },
+  {
+    "id": "M26",
+    "title": "Averaged converter output-filter frequency response",
+    "formula": "Gvd(s)=Vin/(LC s^2 + (L/R)s +1)",
+    "limitation": "Ideal averaged open-loop plant, not a hardware compensation design.",
+    "checks": {
+      "dc_gain": true,
+      "high_frequency_rolloff": true,
+      "stable_poles": true
+    },
+    "notes": "24 V input, L=1.2 mH, C=220 uF, R=10 ohm. Analysis in frequency domain.",
+    "columns": [
+      "frequency_Hz",
+      "gain_dB",
+      "phase_deg"
+    ],
+    "rows": 401,
+    "minimum": [
+      -72.7549673705739,
+      -179.95855003440016
+    ],
+    "maximum": [
+      40.286152027047834,
+      -0.04320044206165186
+    ]
+  },
+  {
+    "id": "M27",
+    "title": "Motor thermal time-constant identification",
+    "formula": "T(t)=Tamb+P Rth(1-exp(-t/tau)); log residual slope=-1/tau",
+    "limitation": "Noise-free synthetic experiment, no machine temperature limits or safety predictions.",
+    "checks": {
+      "tau_identification": true,
+      "initial_temp": true,
+      "thermal_monotonic": true
+    },
+    "notes": "120 W fixed loss, 25 C ambient, 0.35 K/W thermal resistance and 240 s time constant.",
+    "columns": [
+      "time_s",
+      "temperature_C",
+      "log_residual"
+    ],
+    "rows": 181,
+    "minimum": [
+      25.0,
+      -3.750000000000008
+    ],
+    "maximum": [
+      66.01225467404763,
+      0.0
+    ]
+  },
+  {
+    "id": "M28",
+    "title": "Series RLC capacitor energization transient",
+    "formula": "vC=Vs[1-exp(-at)(cos(wdt)+a sin(wdt)/wd)]; i=C dv/dt",
+    "limitation": "Ideal low-voltage lumped model, no switching hardware or live mains test.",
+    "checks": {
+      "ODE_agreement_voltage": true,
+      "ODE_agreement_current": true,
+      "initial_zero": true
+    },
+    "notes": "48 V ideal step, 6 ohm, 18 mH, 200 uF. Compare analytic transient against independent ODE.",
+    "columns": [
+      "time_s",
+      "capacitor_voltage_V",
+      "branch_current_A"
+    ],
+    "rows": 1001,
+    "minimum": [
+      0.0,
+      -1.170816590218638
+    ],
+    "maximum": [
+      64.84412699952499,
+      3.336432204622301
+    ]
+  },
+  {
+    "id": "M29",
+    "title": "Distributed-parameter transmission line no-load charging",
+    "formula": "A=D=cosh(gamma l); B=Zc sinh(gamma l); C=sinh(gamma l)/Zc",
+    "limitation": "Illustrative per-km line constants; no conductor or utility design.",
+    "checks": {
+      "reciprocity": true,
+      "zero_length": true,
+      "charging_increases": true
+    },
+    "notes": "Balanced 132 kV line-line receiving voltage, unloaded and nominal 50 Hz constants.",
+    "columns": [
+      "length_km",
+      "sending_line_voltage_kV",
+      "charging_current_A"
+    ],
+    "rows": 301,
+    "minimum": [
+      123.85884042416353,
+      0.0
+    ],
+    "maximum": [
+      132.0,
+      73.88955798491905
+    ]
+  },
+  {
+    "id": "M30",
+    "title": "Induction-machine steady-state slip envelope",
+    "formula": "T=3 I^2 R2/(s ws), Pmech=(1-s)T ws",
+    "limitation": "Approximate equivalent circuit neglects magnetizing branch, core and mechanical loss.",
+    "checks": {
+      "synchronous_limit": true,
+      "locked_rotor_power": true,
+      "peak_slip": true
+    },
+    "notes": "Four-pole 50 Hz, 230 V phase RMS; resistance and leakage values synthetic.",
+    "columns": [
+      "slip_pu",
+      "developed_torque_Nm",
+      "mechanical_power_kW"
+    ],
+    "rows": 1000,
+    "minimum": [
+      4.031528592356022,
+      0.0
+    ],
+    "maximum": [
+      404.55186910182596,
+      49.44681452727237
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+LLC fundamental-frequency equivalent tank at 1V small signal
+Vdrive in 0 AC 1
+Lr in a 20u
+Cr a b 100n
+Lm b 0 100u
+Rload b 0 12
+.ac dec 240 10k 500k
+.end

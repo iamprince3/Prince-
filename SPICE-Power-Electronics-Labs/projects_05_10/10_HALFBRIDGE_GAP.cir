@@ -1,0 +1,15 @@
+Half bridge 12V low voltage abstract switching positive deadtime
+Vin in 0 12
+Rsource in a 1
+S1 a out gh 0 SWP
+S2 out 0 gl 0 SWP
+D1 out a DFAST
+D2 0 out DFAST
+Lload out n 200u
+Rload n 0 12
+Vgh gh 0 PULSE(0 5 0 20n 20n 9u 20u)
+Vgl gl 0 PULSE(0 5 10u 20n 20n 9u 20u)
+.model SWP SW(Ron=0.04 Roff=100Meg Vt=2.5 Vh=0.05)
+.model DFAST D(Is=1u N=1 Rs=.03 Cjo=20p Tt=5n)
+.tran 20n 1m 0 20n
+.end

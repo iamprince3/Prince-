@@ -1,0 +1,27 @@
+Three-phase SPWM output-filter harmonic study - low-voltage ideal pole sources
+* 24V equivalent dc link, 50Hz reference, 5kHz triangle, modulation index 0.8.
+Vdc dc 0 24
+Va ma 0 SIN(0 0.8 50 0 0 0)
+Vb mb 0 SIN(0 0.8 50 0 0 -120)
+Vc mc 0 SIN(0 0.8 50 0 0 120)
+* Triangular carrier: asin(sin) waveform, normalized +/-1.
+Btri tri 0 V=(2/3.14159265358979)*asin(sin(2*3.14159265358979*5000*time))
+Bpa pa 0 V=V(dc)*u(V(ma)-V(tri))
+Bpb pb 0 V=V(dc)*u(V(mb)-V(tri))
+Bpc pc 0 V=V(dc)*u(V(mc)-V(tri))
+* Symmetric LC shunt filter with floating neutral and numerical reference.
+La pa xa 1m
+Ra xa oa 50m
+Lb pb xb 1m
+Rb xb ob 50m
+Lc pc xc 1m
+Rc xc oc 50m
+Ca oa n 22u
+Cb ob n 22u
+Cc oc n 22u
+RloadA oa n 10
+RloadB ob n 10
+RloadC oc n 10
+Rn n 0 100Meg
+.tran 2u 120m 0 2u
+.end

@@ -1,0 +1,52 @@
+[
+  {
+    "project": "M11",
+    "scenarios": 5,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M12",
+    "scenarios": 9,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M13",
+    "scenarios": 4,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M14",
+    "scenarios": 3,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M15",
+    "scenarios": 9,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M16",
+    "scenarios": 12,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M17",
+    "scenarios": 2,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M18",
+    "scenarios": 4,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M19",
+    "scenarios": 5,
+    "status": "PASS: independent host reference only"
+  },
+  {
+    "project": "M20",
+    "scenarios": 3,
+    "status": "PASS: independent host reference only"
+  }
+]

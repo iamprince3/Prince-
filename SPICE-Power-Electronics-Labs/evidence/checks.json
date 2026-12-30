@@ -1,0 +1,127 @@
+{
+  "engine": "ngspice 44.2 C API",
+  "tests": [
+    {
+      "test": "SEPIC step-up",
+      "pass": true,
+      "criterion": "Post-step output exceeds 8V input"
+    },
+    {
+      "test": "SEPIC ideal ratio",
+      "pass": true,
+      "criterion": "Within 10% of ideal 8D/(1-D)"
+    },
+    {
+      "test": "SEPIC load droop",
+      "pass": true,
+      "criterion": "Added load reduces output"
+    },
+    {
+      "test": "Interleaving input ripple",
+      "pass": true,
+      "criterion": "Ripple lower by >80%"
+    },
+    {
+      "test": "Interleaving comparable output",
+      "pass": true,
+      "criterion": "Mean outputs differ less than 0.1 V"
+    },
+    {
+      "test": "Boost conversion",
+      "pass": true,
+      "criterion": "Near ideal 16V"
+    },
+    {
+      "test": "LLC independent complex transfer",
+      "pass": true,
+      "criterion": "Complex gain differs from analytic impedance by <1e-4"
+    },
+    {
+      "test": "LLC unity near resonance",
+      "pass": true,
+      "criterion": "Gain close to unity at series resonance"
+    },
+    {
+      "test": "LLC high-frequency rolloff",
+      "pass": true,
+      "criterion": "Gain below 0.2 at 500kHz"
+    },
+    {
+      "test": "Charge pump doubling",
+      "pass": true,
+      "criterion": "Output near twice 5V"
+    },
+    {
+      "test": "Charge pump ripple",
+      "pass": true,
+      "criterion": "Ripple <20mV"
+    },
+    {
+      "test": "Charge pump startup",
+      "pass": true,
+      "criterion": "Output rises from initial zero"
+    },
+    {
+      "test": "Equalization reduces mismatch",
+      "pass": true,
+      "criterion": "Final difference <5mV"
+    },
+    {
+      "test": "Larger flying capacitor accelerates settling",
+      "pass": true,
+      "criterion": "100uF reaches 50mV earlier"
+    },
+    {
+      "test": "Surrogate charge envelope",
+      "pass": true,
+      "criterion": "Stack voltage stays within 20mV of initial value"
+    },
+    {
+      "test": "Half bridge normal nonoverlap",
+      "pass": true,
+      "criterion": "No simultaneous gate commands"
+    },
+    {
+      "test": "Half bridge fault overlap",
+      "pass": true,
+      "criterion": "Deliberate simultaneous gates >5%"
+    },
+    {
+      "test": "Half bridge current spike",
+      "pass": true,
+      "criterion": "Peak supply current greater during overlap fault"
+    }
+  ],
+  "metrics": {
+    "05": [
+      "Pre-step mean output 11.527 V",
+      "Post-step mean output 11.435 V",
+      "Post-step ripple 39.5 mVpp"
+    ],
+    "06": [
+      "Aligned input ripple 1.0628 A pp",
+      "Interleaved input ripple 0.0047 A pp",
+      "Ripple reduction 99.56% in ideal matched model"
+    ],
+    "07": [
+      "Ideal series resonance 112.54 kHz",
+      "Complex gain max error 1.341e-15",
+      "Peak sampled gain 1.017 V/V"
+    ],
+    "08": [
+      "Mean output 9.9776 V",
+      "Output ripple 2.661 mVpp",
+      "Power-stage voltage multiplication 1.996x"
+    ],
+    "09": [
+      "47uF reaches 50mV mismatch at 0.246 s",
+      "100uF reaches 50mV at 0.116 s",
+      "Final 100uF mismatch 0.0002 mV"
+    ],
+    "10": [
+      "Positive deadtime gate overlap 0.000%",
+      "Fault case gate overlap 10.098%",
+      "Peak supply current gap/overlap 8.19/11.15 A"
+    ]
+  }
+}

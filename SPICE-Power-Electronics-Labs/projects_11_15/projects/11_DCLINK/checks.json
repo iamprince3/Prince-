@@ -1,0 +1,66 @@
+[
+  {
+    "check": "R100 initial current",
+    "actual": 0.2399836414731003,
+    "expected": 0.24,
+    "abs_tolerance": 0.006,
+    "unit": "A",
+    "PASS": true
+  },
+  {
+    "check": "R100 63.2% voltage",
+    "actual": 15.020689444858478,
+    "expected": 15.020686546421173,
+    "abs_tolerance": 0.025,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "R100 95% time",
+    "actual": 0.2966070530332956,
+    "expected": 0.29660715579742486,
+    "abs_tolerance": 0.001,
+    "unit": "s",
+    "PASS": true
+  },
+  {
+    "check": "R100 final voltage",
+    "actual": 23.74196753563781,
+    "expected": 23.762376237623762,
+    "abs_tolerance": 0.03,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "R47 initial current",
+    "actual": 0.5105642465615093,
+    "expected": 0.5106382978723404,
+    "abs_tolerance": 0.006,
+    "unit": "A",
+    "PASS": true
+  },
+  {
+    "check": "R47 63.2% voltage",
+    "actual": 15.099929594817091,
+    "expected": 15.099923770165605,
+    "abs_tolerance": 0.025,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "R47 95% time",
+    "actual": 0.1401406297032919,
+    "expected": 0.14014075530709424,
+    "abs_tolerance": 0.001,
+    "unit": "s",
+    "PASS": true
+  },
+  {
+    "check": "R47 final voltage",
+    "actual": 23.88771993819285,
+    "expected": 23.887727679904447,
+    "abs_tolerance": 0.03,
+    "unit": "V",
+    "PASS": true
+  }
+]

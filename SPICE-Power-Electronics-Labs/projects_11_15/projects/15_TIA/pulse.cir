@@ -1,0 +1,7 @@
+Optical current to voltage
+Iphoto 0 neg PULSE(0 50u 10u 10n 10n 100u 300u)
+Eamp out 0 0 neg 1Meg
+Rf out neg 100k
+Cf out neg 100p
+.tran 0.1u 150u
+.end

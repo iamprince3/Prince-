@@ -1,0 +1,58 @@
+[
+  {
+    "check": "Output at 5 us",
+    "actual": 0.0,
+    "expected": 0.0,
+    "abs_tolerance": 0.008,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Output at 20 us",
+    "actual": -3.15968257153091,
+    "expected": -3.159661457558822,
+    "abs_tolerance": 0.008,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Output at 40 us",
+    "actual": -4.750939947267969,
+    "expected": -4.750937262107468,
+    "abs_tolerance": 0.008,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Output at 75 us",
+    "actual": -4.992474408441291,
+    "expected": -4.992478957007647,
+    "abs_tolerance": 0.008,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Output at 100 us",
+    "actual": -4.9993776851178575,
+    "expected": -4.999382635196323,
+    "abs_tolerance": 0.008,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "Output at 140 us",
+    "actual": -0.24929214133077005,
+    "expected": -0.24929982129094752,
+    "abs_tolerance": 0.008,
+    "unit": "V",
+    "PASS": true
+  },
+  {
+    "check": "10-90 rise time",
+    "actual": 2.1972094636269906e-05,
+    "expected": 2.1972245773362198e-05,
+    "abs_tolerance": 2e-07,
+    "unit": "s",
+    "PASS": true
+  }
+]
