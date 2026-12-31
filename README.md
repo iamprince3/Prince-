@@ -12,3 +12,8 @@ Independent educational numerical studies, original model source and recorded ve
 Both folders preserve the exact source and test evidence selected for public release, including their earlier README and checksum manifests as historical records for those earlier batches. Each release overview describes the current combined scope. The [release integrity manifest](RELEASE_SHA256SUMS.txt) covers all 166 exact public-approved source and evidence files. The original `# Prince-` heading and prior commit history are retained.
 
 No proprietary simulator binaries, private account data, field telemetry, private reports or unverified demonstration claims are provided.
+
+## Additional educational collections
+
+- [CAMD — Computer Aided Machine Design (17YEE612)](CAMD-17YEE612/README.md): eight manual experiments, seven numerical cores executed in GNU Octave Online 9.3.0, six native Octave/Gnuplot figures and separate Python reference checks. Licensed MATLAB execution of the complete scripts remains unverified. E08 is a blank industrial-visit evidence worksheet, not a completed visit.
+- [Ten Tinkercad-ready offline Arduino Uno circuits](Tinkercad-10-Offline-Circuits/README.md): ten original wiring schematics and sketches; 10/10 C++17 host builds and executions, 43 directed cases and 11,560 input-domain combinations. Native Tinkercad simulator execution and physical hardware verification remain pending.
