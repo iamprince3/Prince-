@@ -1,0 +1,72 @@
+[
+  {
+    "project": "DC microgrid priority load shed",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Thermal ventilation staging",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 5,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Dual-tank transfer supervision",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Differential PV tracker control",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Battery voltage / temperature interlock",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 5,
+    "range_combinations": 1156
+  },
+  {
+    "project": "EV charging pilot interlock model",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 5,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Bidirectional process error controller",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Dual-zone adaptive lighting",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Dual current imbalance monitor",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  },
+  {
+    "project": "Redundant sensor plausibility monitor",
+    "compile": 0,
+    "run": 0,
+    "directed_cases": 4,
+    "range_combinations": 1156
+  }
+]

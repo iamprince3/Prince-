@@ -1,0 +1,8 @@
+Component/source,Pin,Connection
+Arduino Uno,5V,Each pot outer + / TMP36 Vs
+Arduino Uno,GND,Each pot outer − / TMP36 GND; all LED cathodes
+10 kΩ potentiometer,A0,Middle/wiper or Vout; A0 bus-voltage proxy (0–15 V)
+10 kΩ potentiometer,A1,Middle/wiper or Vout; A1 load request (0–100%)
+D5,PWM,220Ω series resistor → green LED anode
+D6,PWM,220Ω series resistor → blue LED anode
+D8,Digital,220Ω series resistor → red LED anode
