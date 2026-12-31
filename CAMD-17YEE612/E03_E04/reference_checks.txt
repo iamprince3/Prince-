@@ -1,0 +1,12 @@
+PASS: E3 wire size sufficient
+PASS: E3 impedance closes
+PASS: E3 induced voltage closes
+PASS: E3 gap trend
+PASS: E3 magnetic circuit relation
+PASS: E4 core positive
+PASS: E4 EMF relation
+PASS: E4 three phase output
+PASS: E4 core area decreasing
+PASS: E4 positive losses
+PASS: E4 aspect ratio
+11 grouped checks passed.

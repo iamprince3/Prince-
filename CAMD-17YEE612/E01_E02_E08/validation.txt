@@ -1,0 +1,7 @@
+Python/NumPy numerical reference checks PASS
+Inverse residual=2.22044604925e-16
+Network current=[-3.649122807017543, 1.2807017543859647, 1.4736842105263157] A
+Network residual=1.7763568394e-15 V
+Periodicity residual=1.66533453694e-15
+Amplitude and endpoint checks PASS
+Native MATLAB was not executed in this script.

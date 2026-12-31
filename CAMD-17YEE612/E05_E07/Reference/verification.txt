@@ -1,0 +1,110 @@
+Python independent calculation checks: 109/109 PASS
+PASS transformer 0.65,1.55,3,3.5: power identity
+PASS transformer 0.65,1.55,3,3.5: flux identity
+PASS transformer 0.65,1.55,3,3.5: turns positive
+PASS transformer 0.65,1.55,3,3.5: winding fit
+PASS transformer 0.65,1.55,3,3.5: loss positive
+PASS transformer 0.65,1.55,3,3.5: energy balance
+PASS transformer 0.65,1.55,3,3.5: current ratio
+PASS transformer 0.65,1.55,3,3.5: area identity
+PASS transformer 0.65,1.35,3,3.5: power identity
+PASS transformer 0.65,1.35,3,3.5: flux identity
+PASS transformer 0.65,1.35,3,3.5: turns positive
+PASS transformer 0.65,1.35,3,3.5: winding fit
+PASS transformer 0.65,1.35,3,3.5: loss positive
+PASS transformer 0.65,1.35,3,3.5: energy balance
+PASS transformer 0.65,1.35,3,3.5: current ratio
+PASS transformer 0.65,1.35,3,3.5: area identity
+PASS transformer 0.65,1.4,3,3.5: power identity
+PASS transformer 0.65,1.4,3,3.5: flux identity
+PASS transformer 0.65,1.4,3,3.5: turns positive
+PASS transformer 0.65,1.4,3,3.5: winding fit
+PASS transformer 0.65,1.4,3,3.5: loss positive
+PASS transformer 0.65,1.4,3,3.5: energy balance
+PASS transformer 0.65,1.4,3,3.5: current ratio
+PASS transformer 0.65,1.4,3,3.5: area identity
+PASS transformer 0.65,1.45,3,3.5: power identity
+PASS transformer 0.65,1.45,3,3.5: flux identity
+PASS transformer 0.65,1.45,3,3.5: turns positive
+PASS transformer 0.65,1.45,3,3.5: winding fit
+PASS transformer 0.65,1.45,3,3.5: loss positive
+PASS transformer 0.65,1.45,3,3.5: energy balance
+PASS transformer 0.65,1.45,3,3.5: current ratio
+PASS transformer 0.65,1.45,3,3.5: area identity
+PASS transformer 0.65,1.5,3,3.5: power identity
+PASS transformer 0.65,1.5,3,3.5: flux identity
+PASS transformer 0.65,1.5,3,3.5: turns positive
+PASS transformer 0.65,1.5,3,3.5: winding fit
+PASS transformer 0.65,1.5,3,3.5: loss positive
+PASS transformer 0.65,1.5,3,3.5: energy balance
+PASS transformer 0.65,1.5,3,3.5: current ratio
+PASS transformer 0.65,1.5,3,3.5: area identity
+PASS transformer 0.65,1.55,3,3.5: power identity
+PASS transformer 0.65,1.55,3,3.5: flux identity
+PASS transformer 0.65,1.55,3,3.5: turns positive
+PASS transformer 0.65,1.55,3,3.5: winding fit
+PASS transformer 0.65,1.55,3,3.5: loss positive
+PASS transformer 0.65,1.55,3,3.5: energy balance
+PASS transformer 0.65,1.55,3,3.5: current ratio
+PASS transformer 0.65,1.55,3,3.5: area identity
+PASS transformer 0.65,1.6,3,3.5: power identity
+PASS transformer 0.65,1.6,3,3.5: flux identity
+PASS transformer 0.65,1.6,3,3.5: turns positive
+PASS transformer 0.65,1.6,3,3.5: winding fit
+PASS transformer 0.65,1.6,3,3.5: loss positive
+PASS transformer 0.65,1.6,3,3.5: energy balance
+PASS transformer 0.65,1.6,3,3.5: current ratio
+PASS transformer 0.65,1.6,3,3.5: area identity
+PASS transformer 0.62,1.5,2.5,3.5: power identity
+PASS transformer 0.62,1.5,2.5,3.5: flux identity
+PASS transformer 0.62,1.5,2.5,3.5: turns positive
+PASS transformer 0.62,1.5,2.5,3.5: winding fit
+PASS transformer 0.62,1.5,2.5,3.5: loss positive
+PASS transformer 0.62,1.5,2.5,3.5: energy balance
+PASS transformer 0.62,1.5,2.5,3.5: current ratio
+PASS transformer 0.62,1.5,2.5,3.5: area identity
+PASS transformer 0.64,1.35,3,3.4: power identity
+PASS transformer 0.64,1.35,3,3.4: flux identity
+PASS transformer 0.64,1.35,3,3.4: turns positive
+PASS transformer 0.64,1.35,3,3.4: winding fit
+PASS transformer 0.64,1.35,3,3.4: loss positive
+PASS transformer 0.64,1.35,3,3.4: energy balance
+PASS transformer 0.64,1.35,3,3.4: current ratio
+PASS transformer 0.64,1.35,3,3.4: area identity
+PASS transformer 0.68,1.55,3.5,3.3: power identity
+PASS transformer 0.68,1.55,3.5,3.3: flux identity
+PASS transformer 0.68,1.55,3.5,3.3: turns positive
+PASS transformer 0.68,1.55,3.5,3.3: winding fit
+PASS transformer 0.68,1.55,3.5,3.3: loss positive
+PASS transformer 0.68,1.55,3.5,3.3: energy balance
+PASS transformer 0.68,1.55,3.5,3.3: current ratio
+PASS transformer 0.68,1.55,3.5,3.3: area identity
+PASS transformer 0.7,1.6,2,3.45: power identity
+PASS transformer 0.7,1.6,2,3.45: flux identity
+PASS transformer 0.7,1.6,2,3.45: turns positive
+PASS transformer 0.7,1.6,2,3.45: winding fit
+PASS transformer 0.7,1.6,2,3.45: loss positive
+PASS transformer 0.7,1.6,2,3.45: energy balance
+PASS transformer 0.7,1.6,2,3.45: current ratio
+PASS transformer 0.7,1.6,2,3.45: area identity
+PASS E05 copper loss monotonic decreasing
+PASS E06 best efficiency V3
+PASS E06 minimum iron loss V2
+PASS E06 minimum copper loss V3
+PASS E06 minimum core area V1
+PASS motor output identity (0.48, 26000)
+PASS motor integral winding (0.48, 26000)
+PASS motor actual flux identity (0.48, 26000)
+PASS motor output identity (0.55, 26000)
+PASS motor integral winding (0.55, 26000)
+PASS motor actual flux identity (0.55, 26000)
+PASS motor output identity (0.4, 26000)
+PASS motor integral winding (0.4, 26000)
+PASS motor actual flux identity (0.4, 26000)
+PASS motor output identity (0.48, 30000)
+PASS motor integral winding (0.48, 30000)
+PASS motor actual flux identity (0.48, 30000)
+PASS motor output identity (0.48, 20000)
+PASS motor integral winding (0.48, 20000)
+PASS motor actual flux identity (0.48, 20000)
+PASS motor baseline matches preliminary sizing
