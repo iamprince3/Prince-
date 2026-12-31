@@ -1,7 +1,7 @@
 # MATLAB Electrical Engineering Simulations
 **Prince Kumar — Electrical Engineering educational portfolio**
 
-20 independent virtual numerical studies. Authentic MATLAB Online R2026b Update 2 (GLNXA64) numerical evidence from the recorded run: **P01–P10 10/10**, **M11–M20 10/10**, M11–M20 64 native scenario rows. This is prior recorded numerical evidence, not a new run in this publication staging. Original P01–P10 graphical exports failed; the separate graphics-only compatibility variant passed all 10 numerical runs. No Simulink blocks, native GUI recording, physical validation, or safety certification claimed.
+20 independent virtual numerical studies in the original release. Historical MATLAB Online R2026b Update 2 (GLNXA64) reports and the retained numerical status CSVs record **P01–P10 10/10 PASS**, **M11–M20 10/10 PASS** and 64 M11–M20 scenario rows. The present documentation audit re-read those status CSVs; original raw session logs are excluded from this public edition and licensed MATLAB was not independently rerun. Original P01–P10 graphical exports were reported failed; the separate graphics-disabled compatibility variant recorded 10/10 numerical PASS. Python reference checks and the recorded numerical results are separate evidence scopes. No Simulink blocks, native GUI recording, physical validation, or safety certification claimed. For the later ten studies and the precise full-collection scope, see [release overview](RELEASE_OVERVIEW.md).
 
 | ID | Study |
 |---|---|
@@ -27,8 +27,8 @@
 | M20 | Simplified wind-energy/overspeed response |
 
 ## Run
-Use MATLAB Online or compatible base MATLAB. For P01–P10, enter the **P01-P10/numerical_compat** folder and run `run_native_evidence`. This is the exact recorded graphics-disabled source set. The **original** folder preserves the originals for provenance, not a passing GUI claim. For M11–M20, enter **M11-M20** and run `BatchNativeEvidence`. Numeric CSVs and wrapper status are emitted in a fresh folder. `RunAll` and `PlotResults` are preserved original utilities; no native graphics claim. `reference.py` with NumPy/SciPy independently checks the M11–M20 synthetic model equations, distinct from MATLAB evidence.
-See exact recorded CSV status files under each evidence folder and SHA256SUMS for provenance. Archived binary MAT files, raw logs, reports, private path identifiers and unrelated material intentionally excluded.
+Use MATLAB Online or compatible base MATLAB. For P01–P10, enter the **P01-P10/numerical_compat** folder and run `run_native_evidence`. This is the retained graphics-disabled source set associated with the recorded numerical status. The **original** folder preserves the originals for provenance, not a passing GUI claim. For M11–M20, enter **M11-M20** and run `BatchNativeEvidence`. Numeric CSVs and wrapper status are emitted in a fresh folder. `RunAll` and `PlotResults` are preserved original utilities; no native graphics claim. `reference.py` with NumPy/SciPy independently checks the M11–M20 synthetic model equations, distinct from the reported native numerical evidence.
+See the retained [P01–P10 status CSV](P01-P10/evidence/status.csv) and [M11–M20 native status CSV](M11-M20/evidence/native_status.csv). SHA256SUMS files are historical release integrity records; the source and result files remain unchanged, and the earlier README is preserved in Git history. Archived binary MAT files, raw logs, reports, private path identifiers and unrelated material intentionally excluded.
 
 ## Limitations
 Synthetic, reduced-order models and parameter assumptions; not approved electrical-installation, relay-setting, battery-management or grid-control designs. No physical system testing or industrial deployment. Research references and equations in the source comments are educational context only.
