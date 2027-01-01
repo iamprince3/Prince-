@@ -1,0 +1,50 @@
+{
+  "method": "Node direct exact TypeScript with extension resolver; not Vitest; synthetic only",
+  "results": [
+    {
+      "test": "baseline reproduces false attack 100",
+      "passed": true
+    },
+    {
+      "test": "baseline reproduces false attack 99",
+      "passed": true
+    },
+    {
+      "test": "baseline reproduces false attack 0",
+      "passed": true
+    },
+    {
+      "test": "candidate rejects/rearms 100",
+      "passed": true
+    },
+    {
+      "test": "candidate rejects/rearms 99",
+      "passed": true
+    },
+    {
+      "test": "candidate rejects/rearms 0",
+      "passed": true
+    },
+    {
+      "test": "candidate rejects/rearms 280",
+      "passed": true
+    },
+    {
+      "test": "stale cooldown cleared after rewind, empty=false",
+      "passed": true
+    },
+    {
+      "test": "stale cooldown cleared after rewind, empty=true",
+      "passed": true
+    },
+    {
+      "test": "nonfinite clock guard retains calibration",
+      "passed": true
+    },
+    {
+      "test": "108000 synthetic static/clipped/recovered index frames no false notes",
+      "passed": true
+    }
+  ],
+  "passed": 11
+}

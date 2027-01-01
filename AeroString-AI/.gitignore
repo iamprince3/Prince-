@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/hand.task
+public/wasm/
+playwright-report/
+test-results/
+.env*
+*.log

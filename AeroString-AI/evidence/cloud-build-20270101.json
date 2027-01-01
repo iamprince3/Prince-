@@ -1,0 +1,20 @@
+{
+  "node": "24.24.0",
+  "npm": "11.21.3",
+  "locked_dependency_install": "PASS: 62 packages",
+  "vitest": {
+    "files": 10,
+    "tests": 68,
+    "passed": 68
+  },
+  "typescript": "PASS",
+  "frontend_only_vite_build": {
+    "status": "PASS",
+    "modules": 2262,
+    "seconds": 1.53,
+    "warning": "chunk exceeds 500kB"
+  },
+  "full_model_build": "BLOCKED: exact pinned model absent; official Hugging Face and Google storage connection timeouts",
+  "physical_camera": "UNVERIFIED",
+  "local_pc": "OFFLINE; unchanged"
+}
