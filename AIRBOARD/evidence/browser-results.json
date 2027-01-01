@@ -1,0 +1,138 @@
+{
+  "results": [
+    {
+      "test": "production page loaded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "camera off by default",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "one starting slide",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "PNG dimensions",
+      "passed": true,
+      "detail": "(1600, 900)"
+    },
+    {
+      "test": "private notes excluded from PNG",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "second slide added",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "new slide cues empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "notes per slide retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "second note retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "lesson clock increments",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "clock pauses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "target editable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "clock resets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "canvas visible",
+      "passed": true,
+      "detail": "{'x': 270, 'y': 105, 'width': 874, 'height': 491.625}"
+    },
+    {
+      "test": "draw makes undo available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "actual canvas ink changes export",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "redo enabled after undo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "session JSON includes explicitly exported note A/B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "local save survives reload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "presenter notes outside actual full screen element",
+      "passed": true,
+      "detail": "{'type': 'work', 'notesInside': False}"
+    },
+    {
+      "test": "presentation mode exits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mobile view canvas accessible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "zero remote network requests",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "test": "zero JS page errors",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "urls": [
+    "http://127.0.0.1:4183/",
+    "http://127.0.0.1:4183/assets/index-DfWGCEgf.js",
+    "http://127.0.0.1:4183/assets/index-BNecxel8.css",
+    "http://127.0.0.1:4183/",
+    "http://127.0.0.1:4183/assets/index-DfWGCEgf.js",
+    "http://127.0.0.1:4183/assets/index-BNecxel8.css"
+  ],
+  "server": [
+    "Pointer-only mode. Set AIRBOARD_ASSETS to the verified Aerostring dist folder for hand tracking.",
+    "AIRBOARD http://127.0.0.1:4183"
+  ]
+}
